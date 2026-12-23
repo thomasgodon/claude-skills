@@ -13,6 +13,11 @@
       "description": "Turn a real room or garden into aligned stylised 3D diorama images (day, day+lights, night, night+lights, per-switch light layers) with Blender and your own image model."
     },
     {
+      "name": "fluvius-dsmr-researcher",
+      "source": "./plugins/fluvius-dsmr-researcher",
+      "description": "Research agent for the Belgian Fluvius DSMR / e-MUCS P1 smart-meter protocol: telegram structure, OBIS codes, M-Bus gas and water, peak demand, spec revisions. Official Fluvius sources, read-only."
+    },
+    {
       "name": "solax-power",
       "source": "./plugins/solax-power",
       "description": "Solax solar inverter domain expert: Modbus registers, power control modes, VPP remote control, use modes, battery and grid behaviour, SolaxCloud. Software integration, not hardware installation."

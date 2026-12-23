@@ -1,0 +1,12 @@
+{
+  "name": "fluvius-dsmr-researcher",
+  "version": "1.0.0",
+  "description": "Research agent for the Belgian Fluvius DSMR / e-MUCS P1 smart-meter protocol: telegram structure, OBIS codes, M-Bus gas and water, peak demand, spec revisions. Answers from official Fluvius sources; read-only.",
+  "author": {
+    "name": "thomasgodon"
+  },
+  "homepage": "https://github.com/thomasgodon/claude-skills/tree/main/plugins/fluvius-dsmr-researcher",
+  "repository": "https://github.com/thomasgodon/claude-skills",
+  "license": "MIT",
+  "keywords": ["fluvius", "dsmr", "e-mucs", "p1", "smart-meter", "obis", "belgium"]
+}
