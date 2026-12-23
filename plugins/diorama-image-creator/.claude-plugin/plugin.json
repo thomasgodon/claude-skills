@@ -5,8 +5,8 @@
   "author": {
     "name": "thomasgodon"
   },
-  "homepage": "https://github.com/thomasgodon/diorama-image-creator",
-  "repository": "https://github.com/thomasgodon/diorama-image-creator",
+  "homepage": "https://github.com/thomasgodon/claude-skills/tree/main/plugins/diorama-image-creator",
+  "repository": "https://github.com/thomasgodon/claude-skills",
   "license": "MIT",
   "keywords": ["blender", "diorama", "3d", "image", "smart-home", "dashboard", "gemini"]
 }

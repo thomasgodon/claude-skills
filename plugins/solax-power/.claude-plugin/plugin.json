@@ -1,0 +1,12 @@
+{
+  "name": "solax-power",
+  "version": "1.0.0",
+  "description": "Solax solar inverter domain expert: Modbus TCP/RTU registers, power control modes, VPP remote control, use modes, battery and grid behaviour, SolaxCloud, for X1/X3 Hybrid and the other Solax families. Software integration, not hardware installation.",
+  "author": {
+    "name": "thomasgodon"
+  },
+  "homepage": "https://github.com/thomasgodon/claude-skills/tree/main/plugins/solax-power",
+  "repository": "https://github.com/thomasgodon/claude-skills",
+  "license": "MIT",
+  "keywords": ["solax", "inverter", "modbus", "solar", "battery", "vpp", "smart-home"]
+}
