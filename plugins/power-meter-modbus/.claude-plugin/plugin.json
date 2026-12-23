@@ -1,0 +1,12 @@
+{
+  "name": "power-meter-modbus",
+  "version": "1.0.0",
+  "description": "Modbus power-meter domain expert: register addresses, function codes, data types and byte order, units, serial defaults, block reads, energy counter semantics, and reaching an RS485 meter through an RS485-to-Ethernet gateway (Modbus TCP versus RTU over TCP). Covers the Eastron SDM120 Modbus (SDM120M). Software integration, not electrical installation.",
+  "author": {
+    "name": "thomasgodon"
+  },
+  "homepage": "https://github.com/thomasgodon/claude-skills/tree/main/plugins/power-meter-modbus",
+  "repository": "https://github.com/thomasgodon/claude-skills",
+  "license": "MIT",
+  "keywords": ["power-meter", "energy-meter", "modbus", "rs485", "eastron", "sdm120", "gateway", "smart-home"]
+}

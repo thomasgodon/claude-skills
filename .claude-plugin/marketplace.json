@@ -23,6 +23,11 @@
       "description": "Research agent for the Belgian Fluvius DSMR / e-MUCS P1 smart-meter protocol: telegram structure, OBIS codes, M-Bus gas and water, peak demand, spec revisions. Official Fluvius sources, read-only."
     },
     {
+      "name": "power-meter-modbus",
+      "source": "./plugins/power-meter-modbus",
+      "description": "Modbus power-meter domain expert: registers, data types and byte order, block reads, energy counter semantics, and reaching an RS485 meter through an RS485-to-Ethernet gateway. Covers the Eastron SDM120 Modbus (SDM120M). Software integration, not electrical installation."
+    },
+    {
       "name": "solax-power",
       "source": "./plugins/solax-power",
       "description": "Solax solar inverter domain expert: Modbus registers, power control modes, VPP remote control, use modes, battery and grid behaviour, SolaxCloud. Software integration, not hardware installation."
