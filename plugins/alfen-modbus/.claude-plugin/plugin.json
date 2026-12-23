@@ -1,0 +1,12 @@
+{
+  "name": "alfen-modbus",
+  "version": "1.0.0",
+  "description": "Alfen EV charger Modbus TCP/IP domain expert: NG9xx (Eve Single/Double Pro-line) registers, the max-current setpoint and its validity time, safe-current fallback, Mode 3 states, 1-phase vs 3-phase, Smart Charging Network, Active Load Balancing setup. Software integration, not electrical installation.",
+  "author": {
+    "name": "thomasgodon"
+  },
+  "homepage": "https://github.com/thomasgodon/claude-skills/tree/main/plugins/alfen-modbus",
+  "repository": "https://github.com/thomasgodon/claude-skills",
+  "license": "MIT",
+  "keywords": ["alfen", "ev-charger", "modbus", "charging", "load-balancing", "ems", "smart-home"]
+}

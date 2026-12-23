@@ -8,6 +8,11 @@
   },
   "plugins": [
     {
+      "name": "alfen-modbus",
+      "source": "./plugins/alfen-modbus",
+      "description": "Alfen EV charger Modbus TCP/IP domain expert: NG9xx registers, the max-current setpoint and its validity time, safe-current fallback, Mode 3 states, Smart Charging Network, Active Load Balancing setup. Software integration, not electrical installation."
+    },
+    {
       "name": "diorama-image-creator",
       "source": "./plugins/diorama-image-creator",
       "description": "Turn a real room or garden into aligned stylised 3D diorama images (day, day+lights, night, night+lights, per-switch light layers) with Blender and your own image model."
